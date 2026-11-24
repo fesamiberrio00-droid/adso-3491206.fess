@@ -3,29 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>45-challenge</title>
+    <title>45-challenge-grid</title>
     <link rel="stylesheet" href="../src/css/styles.css">
     <style>
-        .images {
+        .gallery {
             display: grid;
-            grid
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto 20px;
+            box-sizing: border-box;
+        }
+
+        .gallery div {
+            margin: 5px;
+            background: #8aa4e8;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .a { grid-area: a; }
+        .b { grid-area: b; }
+        .c { grid-area: c; }
+        .d { grid-area: d; }
+        .e { grid-area: e; }
+        .f { grid-area: f; }
+        .g { grid-area: g; }
+
+        .gallery-1 {
+            aspect-ratio: 3 / 3;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            grid-template-areas:
+                "a b c"
+                "d b e"
+                "f f g";
+        }
+
+        .gallery-2 {
+            aspect-ratio: 4 / 3;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            grid-template-areas:
+                "a a b c"
+                "a a d d"
+                "e f d d";
         }
     </style>
 </head>
 <body class="css">
     <nav class="back">
         <a href="index.html">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M112,56V200L40,128Z" opacity="0.2"></path><path d="M216,120H120V56a8,8,0,0,0-13.66-5.66l-72,72a8,8,0,0,0,0,11.32l72,72A8,8,0,0,0,120,200V136h96a8,8,0,0,0,0-16ZM104,180.69,51.31,128,104,75.31Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
         </a>
     </nav>
     <main>
         <header class="mainmenu internal">
-            <h1>45-challenge</h1>
-            <img src="../src/imgs/logo-css.png" alt="CSS">
-            <h3>irregular galley: grid areas</h3>
+            <h1>45-challenge-grid</h1>
+            <img src="../src/imgs/logo-css.png" alt="Html">
+            <h3>Irregular Gallery.</h3>
         </header>
         <section>
-            <h2 class="subtitle">gallery1</h2>
+            <h3>Example 1</h3>
+            <div class="gallery gallery-1">
+                <div class="a"><img src="imgs/tokio.jpg" alt="Image 1"></div>
+                <div class="b"><img src="imgs/leveling.jpg" alt="Image 2"></div>
+                <div class="c"><img src="imgs/choso.jpg" alt="Image 3"></div>
+                <div class="d"><img src="imgs/black clover.jpg" alt="Image 4"></div>
+                <div class="e"><img src="imgs/tank.jpg" alt="Image 5"></div>
+                <div class="f"><img src="imgs/itachi.jpg" alt="Image 6"></div>
+                <div class="g"><img src="imgs/death.jpg" alt="Image 7"></div>
+            </div>
+        </section>
+        <section>
+            <h3>Example 2</h3>
+            <div class="gallery gallery-2">
+                <div class="a"><img src="imgs/tengen.jpg" alt="Image 8"></div>
+                <div class="b"><img src="imgs/rudo.jpg" alt="Image 9"></div>
+                <div class="c"><img src="imgs/danga.jpg" alt="Image 10"></div>
+                <div class="d"><img src="imgs/ren.jpg" alt="Image 11"></div>
+                <div class="e"><img src="imgs/diablo.jpg" alt="Image 12"></div>
+                <div class="f"><img src="imgs/kake.jpg" alt="Image 13"></div>
+            </div>
         </section>
     </main>
 </body>
