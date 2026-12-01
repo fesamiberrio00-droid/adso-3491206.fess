@@ -31,6 +31,42 @@ body {
             }
         }
     }
+    &.js{
+        background: linear-gradient(45deg, black, #f0db4f);
+        background-attachment: fixed;
+        main{
+            header.mainmenu{
+                img{
+                    height:200px;
+                    width:200px;
+                }
+            }
+            menu.mainmenu{
+                margin-top:2rem;
+                a:link, a:visited{
+                    span{
+                        background-color: #f0db4f;
+                        color: #333;
+                        height: 50px;
+                        width: 50px;
+                    }
+                    aside{
+                        h4{
+                            font-size:1.2rem;
+                        }
+                    }
+                }
+            }
+        }
+        section{
+            margin: 2rem auto;
+            h2.subtitle{
+                color: #f0db4f;
+                border-bottom: 2px dotted #f0db4f;
+                padding-bottom: 0.4rem;
+    }
+}
+}
     &.css{
         background: linear-gradient(45deg, black, #663399);
         background-attachment: fixed;
